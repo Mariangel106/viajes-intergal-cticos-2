@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/utils.css">
+  <link rel="stylesheet" href="css/app.css">
+
+  <title>Viajes Intergalacticos</title>
+</head>
+<body>
+
+<!-- SPLASH -->
+<section id="splash" class="screen splash">
+  <div class="stars"></div>
+  <img src="assets/img/jupiter.avif" class="splash__planet" alt="Planeta Jupiter">
+  <div class="container splash__content">
+    <p class="eyebrow">Orbital boarding pass</p>
+    <h1>Viajes Intergalacticos</h1>
+    <p>Reserva tu proximo salto espacial con rutas planetarias, naves premium y una experiencia lista para despegar.</p>
+    <a href="#home" class="btn btn--primary">Entrar a la app</a>
+  </div>
+</section>                                                                               
+
+<!-- HOME -->
+<section id="home" class="screen app-shell">
+  <div class="stars"></div>
+  <div class="container">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Hola, estimado usuario</p>
+        <h1>Elige tu destino</h1>
+      </div>
+      <a href="#receipt" class="avatar" aria-label="Ver recibo">M</a>
+    </header>
+
+    <div class="hero-panel">
+      <div>
+        <p class="eyebrow">Ruta destacada</p>
+        <h2>Tierra a Marte</h2>
+        <p>18 dias de viaje, cabina panoramica y conexion directa al puerto orbital.</p>
+      </div>
+      <img src="assets/img/marteapp.avif" alt="Planeta Marte" class="hero-panel__planet">
+    </div>
+
+    <nav class="home__actions" aria-label="Acciones principales">
+      <a href="#travel" class="action-card glass"><span>01</span> Viajar</a>
+      <a href="#home" class="action-card glass"><span>02</span> Explorar</a>
+      <a href="#payment" class="action-card glass"><span>03</span> Reservar</a>
+    </nav>
+
+    <section class="destinations" aria-label="Destinos disponibles">
+      <a href="#travel" class="destination-card glass">
+        <img src="assets/img/tierraappp.avif" alt="Planeta Tierra" class="planet">
+        <div>
+          <h3>TIERRA</h3>
+          <p>Puerto de salida</p>
+        </div>
+        <strong>$0</strong>
+      </a>
+
+      <a href="#travel" class="destination-card glass destination-card--featured">
+        <img src="assets/img/marteapp.avif" alt="Planeta Marte" class="planet">
+        <div>
+          <h3>Marte</h3>
+          <p>Destino recomendado</p>
+        </div>
+        <strong>$900 USD</strong>
+      </a>
+
+      <a href="#travel" class="destination-card glass">
+        <img src="assets/img/jupiter.avif" alt="Planeta Jupiter" class="planet">
+        <div>
+          <h3>Jupiter</h3>
+          <p>Expedicion premium</p>
+        </div>
+        <strong>$1.240</strong> 
+      </a>
+    </section>
+  </div>
+</section>
+
+<!-- TRAVEL -->
+<section id="travel" class="screen travel">
+  <div class="stars"></div>
+  <img src="assets/img/tierraappp.avif" class="planet-left" alt="Planeta Tierra">
+  <img src="assets/img/marteapp.avif" class="planet-right" alt="Planeta Marte">
+
+  <div class="route" aria-hidden="true">
+    <span class="ship">+</span>
+  </div>
+
+  <div class="container travel__content">
+    <div class="chips">
+      <span>Tierra</span>
+      <span>Marte</span>
+    </div>
+
+    <h1>Selecciona tu nave</h1>
+    <p> class="travel__copy"Compara cabinas y activa la tarjeta inferior para ver mas opciones de vuelo.</p>
+
+    <input type="checkbox" id="sheet-toggle" hidden>
+
+    <label for="sheet-toggle" class="btn btn--primary">
+      Ver naves disponibles
+    </label>
+
+    <div class="sheet glass">
+      <div class="sheet__handle"></div>
+
+      <div class="vehicle vehicle--active">
+        <div>
+          <strong>Crew Dragon</strong>
+          <p>Cabina panoramica</p>
+        </div>
+        <span>$48.5</span>
+      </div>
+
+      <div class="vehicle">
+        <div>
+          <strong>Starliner</strong>
+          <p>Modo confort</p>
+        </div>
+        <span>$52.0</span>
+      </div>
+
+      <div class="vehicle">
+        <div>
+          <strong>Dream Chaser</strong>
+          <p>Velocidad superior</p>
+        </div>
+        <span>$60.0</span>
+      </div>
+
+      <label class="range-label" for="speed">Velocidad orbital</label>
+      <input id="speed" type="range" min="0" max="100" value="68">
+
+      <a href="#payment" class="btn btn--primary">Conectar wallet</a>
+    </div>
+  </div>
+</section>
+
+<!-- PAYMENT -->
+<section id="payment" class="screen app-shell">
+  <div class="stars"></div>
+  <div class="container">
+  <p class="eyebrow">Checkout seguro</p>
+  <h1>Metodos de pago</h1>
+
+  <div class="payment__list">
+
+    <div class="payment__item glass">
+      <div>
+        <strong>Tarjeta **** 1234</strong>
+        <p>Credito interplanetario</p>
+      </div>
+      <span>Default</span>
+    </div>
+
+    <div class="payment__item glass">
+      <div>
+        <strong>Tarjeta **** 5678</strong>
+        <p>Wallet de respaldo</p>
+      </div>
+    </div>
+
+  </div>
+
+  <a href="#receipt" class="btn btn--primary">Continuar</a>
+  </div>
+</section>
+
+<!-- RECEIPT -->
+<section id="receipt" class="screen app-shell receipt-screen">
+  <div class="stars"></div>
+  <div class="container">
+  <div class="receipt glass">
+    <p class="eyebrow">Reserva confirmada</p>
+    <h2>$859.50</h2>
+
+    <p>Tierra -> Marte</p>
+    <p>Asiento 24A</p>
+    <p>Total $859.50</p>
+    <a href="#home" class="btn btn--primary">Volver al inicio</a>
+  </div>
+  </div>
+</section>
+
+</body>
+</html>

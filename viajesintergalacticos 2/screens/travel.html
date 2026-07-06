@@ -1,0 +1,63 @@
+<!-- TRAVEL -->
+<section id="travel" class="screen travel">
+  <!-- section agrupa la pantalla Travel; id permite llegar con href="#travel". -->
+  <!-- screen controla visibilidad general y travel aplica estilos propios de esta vista. -->
+
+  <!-- PLANETAS FONDO -->
+  <img src="../assets/img/tierraappp.avif" class="planet-left" alt="Planeta Tierra">
+  <!-- planet-left ubica la Tierra al lado izquierdo como elemento visual. -->
+  <img src="../assets/img/marteapp.avif" class="planet-right" alt="Planeta Marte">
+  <!-- planet-right ubica Marte al lado derecho como destino. -->
+
+  <!-- RUTA -->
+  <div class="route"></div>
+  <!-- route dibuja la ruta/orbita entre los planetas. -->
+
+  <!-- CONTENEDOR -->
+  <div class="container">
+    <!-- container centra y limita el ancho del contenido. -->
+
+    <input type="checkbox" id="sheet-toggle" hidden>
+    <!-- checkbox controla si la tarjeta inferior se abre; hidden lo oculta. -->
+    <!-- id permite que el label lo active usando for="sheet-toggle". -->
+
+    <!-- CHIPS -->
+    <div class="chips">
+      <!-- chips contiene etiquetas pequenas de origen y destino. -->
+      <span>Earth</span>
+      <!-- span marca un pedazo corto de texto dentro de un bloque. -->
+      <span>Mars</span>
+    </div>
+
+    <!-- BOTÓN -->
+    <label for="sheet-toggle" class="btn btn--primary">
+      <!-- label funciona como boton porque activa el checkbox indicado en for. -->
+      Select Ship
+    </label>
+
+    <!-- SHEET -->
+    <div class="sheet glass">
+      <!-- sheet es la tarjeta inferior desplegable; glass le da efecto de vidrio. -->
+
+      <div class="vehicle vehicle--active">
+        <!-- vehicle representa una nave; vehicle--active indica la opcion seleccionada. -->
+        🚀 Crew Dragon <span>$48.5</span>
+        <!-- span separa y permite estilizar el precio. -->
+      </div>
+
+      <div class="vehicle">
+        🚀 Starliner <span>$52.0</span>
+      </div>
+
+      <div class="vehicle">
+        🚀 Dream Chaser <span>$60.0</span>
+      </div>
+
+      <input type="range" min="0" max="100">
+      <!-- input range crea un control deslizable entre min y max. -->
+
+    </div>
+
+  </div>
+
+</section>

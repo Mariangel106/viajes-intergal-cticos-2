@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!-- Indica que este archivo usa HTML5. -->
+<html lang="en">
+<!-- html es la raiz del documento. -->
+<head>
+  <!-- head guarda configuraciones y enlaces a hojas de estilo. -->
+  <meta charset="UTF-8">
+  <!-- charset permite usar caracteres especiales correctamente. -->
+
+  <link rel="stylesheet" href="../css/utils.css">
+  <!-- Carga estilos generales compartidos. -->
+  <link rel="stylesheet" href="../css/app.css">
+  <!-- Carga estilos propios de la app. -->
+
+  <title>Booking</title>
+  <!-- title aparece en la pestana del navegador. -->
+</head>
+<body>
+<!-- body contiene el resumen visible de la reserva. -->
+
+<div class="container">
+  <!-- container centra el contenido y limita el ancho. -->
+
+  <h1>Booking Summary</h1>
+  <!-- h1 es el titulo principal del resumen. -->
+
+  <div class="glass" style="margin-top:16px;">
+    <!-- glass da el efecto de tarjeta transparente; style agrega margen superior solo aqui. -->
+    <p><strong>Route:</strong> Earth → Mars</p>
+    <!-- strong resalta la etiqueta antes del dato. -->
+    <p><strong>Ship:</strong> Crew Dragon</p>
+    <p><strong>Duration:</strong> 18 Days</p>
+    <p><strong>Price:</strong> $48.5</p>
+  </div>
+
+  <a href="../index.html#payment" class="btn btn--primary">
+    <!-- a enlaza con la pantalla de pago del index; btn lo muestra como boton. -->
+    Continue to Payment
+  </a>
+
+</div>
+
+</body>
+</html>
